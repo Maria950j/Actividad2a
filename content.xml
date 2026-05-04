@@ -1,0 +1,709 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE ode SYSTEM "content.dtd">
+<ode xmlns="http://www.intef.es/xsd/ode" version="2.0">
+<userPreferences>
+  <userPreference>
+    <key>theme</key>
+    <value>nova</value>
+  </userPreference>
+</userPreferences>
+<odeResources>
+  <odeResource>
+    <key>odeId</key>
+    <value>20260504214624Y0WWGW</value>
+  </odeResource>
+  <odeResource>
+    <key>odeVersionId</key>
+    <value>20260504214624G80MPY</value>
+  </odeResource>
+  <odeResource>
+    <key>exe_version</key>
+    <value>4.0.0</value>
+  </odeResource>
+</odeResources>
+<odeProperties>
+  <odeProperty>
+    <key>pp_title</key>
+    <value>Actividad 2.a</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_author</key>
+    <value>Maria Jesus Fernandez</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_description</key>
+    <value>Actividad perteneciente al curso de Competencia Digital Docente B2</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_lang</key>
+    <value>es</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_license</key>
+    <value>creative commons: attribution - share alike 4.0</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_licenseUrl</key>
+    <value>https://creativecommons.org/licenses/by-sa/4.0/</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_theme</key>
+    <value>nova</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_exelearning_version</key>
+    <value>v4.0.0</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_modified</key>
+    <value>1777921075325</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_addExeLink</key>
+    <value>true</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_addPagination</key>
+    <value>false</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_addSearchBox</key>
+    <value>false</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_addAccessibilityToolbar</key>
+    <value>false</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_addMathJax</key>
+    <value>false</value>
+  </odeProperty>
+  <odeProperty>
+    <key>exportSource</key>
+    <value>true</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_globalFont</key>
+    <value>default</value>
+  </odeProperty>
+</odeProperties>
+<odeNavStructures>
+<odeNavStructure>
+  <odePageId>page-moos5mq4-7k1jy4w5l</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>El cerebro y tú</pageName>
+  <odeNavStructureOrder>0</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>El cerebro y tú</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-moos5mq4-7k1jy4w5l</odePageId>
+      <odeBlockId>block-moos5mq5-lytino76a</odeBlockId>
+      <blockName>Descripción de la Situación de Aprendizaje</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>0</odePagStructureOrder>
+      <odePagStructureProperties>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-moos5mq4-7k1jy4w5l</odePageId>
+          <odeBlockId>block-moos5mq5-lytino76a</odeBlockId>
+          <odeIdeviceId>idevice-moos5mq5-2e54kdvp3</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p style="text-align: justify;">La Situación de Aprendizaje se basa conocer uno de los órganos fundamentales de nuestro cuerpo: el cerebro.</p>
+<p style="text-align: justify;">Se trata de establecer un punto de partida para ahondar en el autoconocimiento, y ser consciente de nuestro  potencial personal y profesional.</p>
+<p style="text-align: justify;">A partir de lo anterior, el alumnado debe reflexionar acerca de hasta qué punto nuestras habilidades y destrezas están condicionadas por los mecanismos biológicos que rigen nuestro cuerpo, y en concreto, de las funciones básicas, sensorial, integradora y motora, que se gobiernan desde el cerebro.</p>
+<p><br /></p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-moos5mq5-2e54kdvp3","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p style=\"text-align: justify;\">La Situación de Aprendizaje se basa conocer uno de los órganos fundamentales de nuestro cuerpo: el cerebro.</p>\n<p style=\"text-align: justify;\">Se trata de establecer un punto de partida para ahondar en el autoconocimiento, y ser consciente de nuestro  potencial personal y profesional.</p>\n<p style=\"text-align: justify;\">A partir de lo anterior, el alumnado debe reflexionar acerca de hasta qué punto nuestras habilidades y destrezas están condicionadas por los mecanismos biológicos que rigen nuestro cuerpo, y en concreto, de las funciones básicas, sensorial, integradora y motora, que se gobiernan desde el cerebro.</p>\n<p><br /></p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+    <odePagStructure>
+      <odePageId>page-moos5mq4-7k1jy4w5l</odePageId>
+      <odeBlockId>block-moos5mq5-v3qdxlo2a</odeBlockId>
+      <blockName>Etapa educativa y nivel </blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-moos5mq4-7k1jy4w5l</odePageId>
+          <odeBlockId>block-moos5mq5-v3qdxlo2a</odeBlockId>
+          <odeIdeviceId>idevice-moos5mq5-jok68g83p</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<p>4º curso de Enseñanza Secundaria Obligatoria (ESO)</p>]]></htmlView>
+          <jsonProperties><![CDATA[{"textTextarea":"<p>4º curso de Enseñanza Secundaria Obligatoria (ESO)</p>"}]]></jsonProperties>
+          <odeComponentsOrder>1</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+    <odePagStructure>
+      <odePageId>page-moos5mq4-7k1jy4w5l</odePageId>
+      <odeBlockId>block-moos5mq5-mkiac9fio</odeBlockId>
+      <blockName>Área y materia</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>2</odePagStructureOrder>
+      <odePagStructureProperties>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-moos5mq4-7k1jy4w5l</odePageId>
+          <odeBlockId>block-moos5mq5-mkiac9fio</odeBlockId>
+          <odeIdeviceId>idevice-moos5mq5-ig0yauvdm</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<p>Área de <em>Economía</em>, materia de <em>Formación y Orientación Personal y Profesional</em> (FOP)</p>]]></htmlView>
+          <jsonProperties><![CDATA[{"textTextarea":"<p>Área de <em>Economía</em>, materia de <em>Formación y Orientación Personal y Profesional</em> (FOP)</p>"}]]></jsonProperties>
+          <odeComponentsOrder>2</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+    <odePagStructure>
+      <odePageId>page-moos5mq4-7k1jy4w5l</odePageId>
+      <odeBlockId>block-moos5mq5-i65ej3363</odeBlockId>
+      <blockName>Agrupamientos y organización espacial</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>3</odePagStructureOrder>
+      <odePagStructureProperties>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-moos5mq4-7k1jy4w5l</odePageId>
+          <odeBlockId>block-moos5mq5-i65ej3363</odeBlockId>
+          <odeIdeviceId>idevice-moos5mq5-mfomb4kiq</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<p style="text-align: justify;">La materia se imparte al grupo de 4ºA.</p>
+<p style="text-align: justify;">La organización espacial será flexible, <em>individual</em>, <em>gran grupo</em> o <em>grupo-clase</em> y <em>pequeño grupo heterogéneo</em>, según los objetivos a alcanzar, el tipo de sesión y la actividad a tratar, y siempre teniendo en cuenta las necesidades específicas del alumnado. </p>]]></htmlView>
+          <jsonProperties><![CDATA[{"textTextarea":"<p style=\"text-align: justify;\">La materia se imparte al grupo de 4ºA.</p>\n<p style=\"text-align: justify;\">La organización espacial será flexible, <em>individual</em>, <em>gran grupo</em> o <em>grupo-clase</em> y <em>pequeño grupo heterogéneo</em>, según los objetivos a alcanzar, el tipo de sesión y la actividad a tratar, y siempre teniendo en cuenta las necesidades específicas del alumnado. </p>"}]]></jsonProperties>
+          <odeComponentsOrder>3</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+    <odePagStructure>
+      <odePageId>page-moos5mq4-7k1jy4w5l</odePageId>
+      <odeBlockId>block-moos5mq5-wtaolda9j</odeBlockId>
+      <blockName>Temporalización</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>4</odePagStructureOrder>
+      <odePagStructureProperties>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-moos5mq4-7k1jy4w5l</odePageId>
+          <odeBlockId>block-moos5mq5-wtaolda9j</odeBlockId>
+          <odeIdeviceId>idevice-moos5mq5-ra6k3xrlx</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p style="text-align: justify;">La Situación de Aprendizaje seguirá la siguiente planificación:</p>
+<ul style="list-style-type: circle;">
+<li style="text-align: justify;">Sesión 1 (55 minutos): ¿Qué es el cerebro?
+<ul style="list-style-type: disc;">
+<li>Actividades 1 y 2</li>
+</ul>
+</li>
+<li style="text-align: justify;">Sesión 2 (55 minutos): La importancia de las neuronas
+<ul style="list-style-type: disc;">
+<li>Actividades 1 y 2</li>
+</ul>
+</li>
+<li style="text-align: justify;">Sesión 3 (55 minutos): Practicando lo aprendido
+<ul style="list-style-type: disc;">
+<li>Actividades 1 y 2</li>
+</ul>
+</li>
+<li style="text-align: justify;">Sesión 4 (55 minutos): Elaborando productos
+<ul style="list-style-type: disc;">
+<li>Actividad 1 </li>
+</ul>
+</li>
+<li>Sesión 5 (55 minutos): Presentaciones y reflexión final
+<ul style="list-style-type: disc;">
+<li style="text-align: justify;">Actividades 1 y 2</li>
+</ul>
+</li>
+</ul>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-moos5mq5-ra6k3xrlx","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p style=\"text-align: justify;\">La Situación de Aprendizaje seguirá la siguiente planificación:</p>\n<ul style=\"list-style-type: circle;\">\n<li style=\"text-align: justify;\">Sesión 1 (55 minutos): ¿Qué es el cerebro?\n<ul style=\"list-style-type: disc;\">\n<li>Actividades 1 y 2</li>\n</ul>\n</li>\n<li style=\"text-align: justify;\">Sesión 2 (55 minutos): La importancia de las neuronas\n<ul style=\"list-style-type: disc;\">\n<li>Actividades 1 y 2</li>\n</ul>\n</li>\n<li style=\"text-align: justify;\">Sesión 3 (55 minutos): Practicando lo aprendido\n<ul style=\"list-style-type: disc;\">\n<li>Actividades 1 y 2</li>\n</ul>\n</li>\n<li style=\"text-align: justify;\">Sesión 4 (55 minutos): Elaborando productos\n<ul style=\"list-style-type: disc;\">\n<li>Actividad 1 </li>\n</ul>\n</li>\n<li>Sesión 5 (55 minutos): Presentaciones y reflexión final\n<ul style=\"list-style-type: disc;\">\n<li style=\"text-align: justify;\">Actividades 1 y 2</li>\n</ul>\n</li>\n</ul>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>4</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+    <odePagStructure>
+      <odePageId>page-moos5mq4-7k1jy4w5l</odePageId>
+      <odeBlockId>block-moos5mq5-2hdfte1lu</odeBlockId>
+      <blockName>Productos</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>5</odePagStructureOrder>
+      <odePagStructureProperties>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-moos5mq4-7k1jy4w5l</odePageId>
+          <odeBlockId>block-moos5mq5-2hdfte1lu</odeBlockId>
+          <odeIdeviceId>idevice-moos5mq5-xt58zwidf</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<p style="text-align: justify;">A lo largo de la Situación de Aprendizaje, los alumnos y las alumnas desarrollarán los siguientes productos:</p>
+<ul style="list-style-type: circle;">
+<li style="text-align: justify;">Sesión 1, Actividad 2: dibujo en el cuaderno de un cerebro a partir de una plantilla proporcionada por el profesor o la profesora, identificando sus hemisferios y lóbulos.</li>
+<li style="text-align: justify;">Sesión 2, Actividad 2: dibujo en el cuaderno de la estructura de una neurona.</li>
+<li style="text-align: justify;">Sesión 4, Actividad 1: crear, en pequeño grupo de 3 alumnos y/o alumnas,  una presentación interactiva con Genially identificando, a partir de una situación de la vida cotidiana, la parte del cerebro que interviene en la misma.</li>
+<li style="text-align: justify;">Sesión 5, Actividad 2: reflexión grupal acerca de la importancia del cerebro en nuestras vidas, que será recogida en un podcast.</li>
+</ul>]]></htmlView>
+          <jsonProperties><![CDATA[{"textTextarea":"<p style=\"text-align: justify;\">A lo largo de la Situación de Aprendizaje, los alumnos y las alumnas desarrollarán los siguientes productos:</p>\n<ul style=\"list-style-type: circle;\">\n<li style=\"text-align: justify;\">Sesión 1, Actividad 2: dibujo en el cuaderno de un cerebro a partir de una plantilla proporcionada por el profesor o la profesora, identificando sus hemisferios y lóbulos.</li>\n<li style=\"text-align: justify;\">Sesión 2, Actividad 2: dibujo en el cuaderno de la estructura de una neurona.</li>\n<li style=\"text-align: justify;\">Sesión 4, Actividad 1: crear, en pequeño grupo de 3 alumnos y/o alumnas,  una presentación interactiva con Genially identificando, a partir de una situación de la vida cotidiana, la parte del cerebro que interviene en la misma.</li>\n<li style=\"text-align: justify;\">Sesión 5, Actividad 2: reflexión grupal acerca de la importancia del cerebro en nuestras vidas, que será recogida en un podcast.</li>\n</ul>"}]]></jsonProperties>
+          <odeComponentsOrder>5</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+    <odePagStructure>
+      <odePageId>page-moos5mq4-7k1jy4w5l</odePageId>
+      <odeBlockId>block-moos5mq5-zkffj815c</odeBlockId>
+      <blockName>Herramientas tecnológicas</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>6</odePagStructureOrder>
+      <odePagStructureProperties>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-moos5mq4-7k1jy4w5l</odePageId>
+          <odeBlockId>block-moos5mq5-zkffj815c</odeBlockId>
+          <odeIdeviceId>idevice-moos5mq5-qfin1m4u6</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<p>Herramientas tecnológicas utilizadas por el profesorado:</p>
+<ul style="list-style-type: disc;">
+<li style="text-align: justify;">Dispositivos digitales con conexión a internet (ordenador conectado a pizarra digital o proyector y pantalla)</li>
+<li style="text-align: justify;">Aplicaciones de Microsoft 365 (word, powerpoint, Onedrive y Teams)</li>
+</ul>
+<p style="text-align: justify;">Herramientas tecnológicas utilizadas por el alumnado:</p>
+<ul style="list-style-type: disc;">
+<li style="text-align: justify;">Dispositivos digitales con conexión a internet (ordenador conectado a pizarra digital o proyector y pantalla)</li>
+<li style="text-align: justify;">Aplicaciones de Microsoft 365 (word, powerpoint, Onedrive, Sway y Teams)</li>
+<li style="text-align: justify;">Memoria USB en caso de no funcionamiento de nube para almacenamiento de datos</li>
+<li style="text-align: justify;">Aplicación Genially</li>
+<li style="text-align: justify;">Aplicación para reproducción de podcast Ivoox.</li>
+</ul>
+<p>Recursos complementarios:</p>
+<ul style="list-style-type: disc;">
+<li>Directorio de repositorios de acceso abierto.</li>
+<li>OpenDOAR</li>
+<li>Flaticon</li>
+</ul>]]></htmlView>
+          <jsonProperties><![CDATA[{"textTextarea":"<p>Herramientas tecnológicas utilizadas por el profesorado:</p>\n<ul style=\"list-style-type: disc;\">\n<li style=\"text-align: justify;\">Dispositivos digitales con conexión a internet (ordenador conectado a pizarra digital o proyector y pantalla)</li>\n<li style=\"text-align: justify;\">Aplicaciones de Microsoft 365 (word, powerpoint, Onedrive y Teams)</li>\n</ul>\n<p style=\"text-align: justify;\">Herramientas tecnológicas utilizadas por el alumnado:</p>\n<ul style=\"list-style-type: disc;\">\n<li style=\"text-align: justify;\">Dispositivos digitales con conexión a internet (ordenador conectado a pizarra digital o proyector y pantalla)</li>\n<li style=\"text-align: justify;\">Aplicaciones de Microsoft 365 (word, powerpoint, Onedrive, Sway y Teams)</li>\n<li style=\"text-align: justify;\">Memoria USB en caso de no funcionamiento de nube para almacenamiento de datos</li>\n<li style=\"text-align: justify;\">Aplicación Genially</li>\n<li style=\"text-align: justify;\">Aplicación para reproducción de podcast Ivoox.</li>\n</ul>\n<p>Recursos complementarios:</p>\n<ul style=\"list-style-type: disc;\">\n<li>Directorio de repositorios de acceso abierto.</li>\n<li>OpenDOAR</li>\n<li>Flaticon</li>\n</ul>"}]]></jsonProperties>
+          <odeComponentsOrder>6</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-moos5mq4-8yzla64fl</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>Intención educativa</pageName>
+  <odeNavStructureOrder>1</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Intención educativa</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-moos5mq4-8yzla64fl</odePageId>
+      <odeBlockId>block-moos5mq5-8j9zabvy8</odeBlockId>
+      <blockName>Justificación</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>0</odePagStructureOrder>
+      <odePagStructureProperties>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-moos5mq4-8yzla64fl</odePageId>
+          <odeBlockId>block-moos5mq5-8j9zabvy8</odeBlockId>
+          <odeIdeviceId>idevice-moos5mq5-jw2suaxdk</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<p style="text-align: justify;">La elaboración de un proyecto o itinerario personal y profesional de cara al futuro, tal y como plantea esta asignatura, comienza con una profunda reflexión acerca de uno mismo.</p>
+<p style="text-align: justify;">La práctica del autoconocimiento parte de la consideración de lo que somos, seres humanos. Y como tales, estamos dotados de un cerebro desarrollado que debemos conocer.</p>
+<p style="text-align: justify;">Esta Situación de Aprendizaje conecta, por tanto, con esa parte esencial de los individuos que es el cerebro.</p>
+<p></p>]]></htmlView>
+          <jsonProperties><![CDATA[{"textTextarea":"<p style=\"text-align: justify;\">La elaboración de un proyecto o itinerario personal y profesional de cara al futuro, tal y como plantea esta asignatura, comienza con una profunda reflexión acerca de uno mismo.</p>\n<p style=\"text-align: justify;\">La práctica del autoconocimiento parte de la consideración de lo que somos, seres humanos. Y como tales, estamos dotados de un cerebro desarrollado que debemos conocer.</p>\n<p style=\"text-align: justify;\">Esta Situación de Aprendizaje conecta, por tanto, con esa parte esencial de los individuos que es el cerebro.</p>\n<p></p>"}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+    <odePagStructure>
+      <odePageId>page-moos5mq4-8yzla64fl</odePageId>
+      <odeBlockId>block-moos5mq5-nlw5pifg4</odeBlockId>
+      <blockName>Relación con ODS y Retos del siglo XXI</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-moos5mq4-8yzla64fl</odePageId>
+          <odeBlockId>block-moos5mq5-nlw5pifg4</odeBlockId>
+          <odeIdeviceId>idevice-moos5mq5-rpt8tvf3x</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<p style="text-align: justify;">Esta Situación de Aprendizaje se relaciona con los ODS:</p>
+<ul style="list-style-type: disc;">
+<li style="text-align: justify;">3. Salud y bienestar.</li>
+<li style="text-align: justify;">5. Igualdad de género. </li>
+<li style="text-align: justify;">10. Reducción de las desigualdades.</li>
+</ul>
+<p style="text-align: justify;">Y se relaciona con los Retos del siglo XXI:</p>
+<ul style="list-style-type: disc;">
+<li style="text-align: justify;">Desarrollar estilos de vida saludables.</li>
+<li style="text-align: justify;">Promover la igualdad de género.</li>
+<li style="text-align: justify;">Desarrollar las habilidades que le permitan seguir aprendiendo a lo largo de la vida.<br /><br /></li>
+</ul>]]></htmlView>
+          <jsonProperties><![CDATA[{"textTextarea":"<p style=\"text-align: justify;\">Esta Situación de Aprendizaje se relaciona con los ODS:</p>\n<ul style=\"list-style-type: disc;\">\n<li style=\"text-align: justify;\">3. Salud y bienestar.</li>\n<li style=\"text-align: justify;\">5. Igualdad de género. </li>\n<li style=\"text-align: justify;\">10. Reducción de las desigualdades.</li>\n</ul>\n<p style=\"text-align: justify;\">Y se relaciona con los Retos del siglo XXI:</p>\n<ul style=\"list-style-type: disc;\">\n<li style=\"text-align: justify;\">Desarrollar estilos de vida saludables.</li>\n<li style=\"text-align: justify;\">Promover la igualdad de género.</li>\n<li style=\"text-align: justify;\">Desarrollar las habilidades que le permitan seguir aprendiendo a lo largo de la vida.<br /><br /></li>\n</ul>"}]]></jsonProperties>
+          <odeComponentsOrder>1</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-moos5mq4-jx5e5fve8</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>Elementos curriculares</pageName>
+  <odeNavStructureOrder>2</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Elementos curriculares</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-moos5mq4-jx5e5fve8</odePageId>
+      <odeBlockId>block-moos5mq5-3atilmnud</odeBlockId>
+      <blockName>Competencias clave</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>0</odePagStructureOrder>
+      <odePagStructureProperties>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-moos5mq4-jx5e5fve8</odePageId>
+          <odeBlockId>block-moos5mq5-3atilmnud</odeBlockId>
+          <odeIdeviceId>idevice-moos5mq5-tlp75k2c3</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<p>- Competencia en Comunicación Lingüística (CCL2) .</p>
+<p>- Competencia Digital (CD3).</p>
+<p>- Competencia Personal, Social y de Aprender a Aprender (CPSAA3).</p>
+<p></p>]]></htmlView>
+          <jsonProperties><![CDATA[{"textTextarea":"<p>- Competencia en Comunicación Lingüística (CCL2) .</p>\n<p>- Competencia Digital (CD3).</p>\n<p>- Competencia Personal, Social y de Aprender a Aprender (CPSAA3).</p>\n<p></p>"}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+    <odePagStructure>
+      <odePageId>page-moos5mq4-jx5e5fve8</odePageId>
+      <odeBlockId>block-moos5mq5-c42s7x4fe</odeBlockId>
+      <blockName>Competencias específicas</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-moos5mq4-jx5e5fve8</odePageId>
+          <odeBlockId>block-moos5mq5-c42s7x4fe</odeBlockId>
+          <odeIdeviceId>idevice-moos5mq5-gpl397ki2</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<p style="text-align: justify;">La presente Situación de Aprendizaje se relaciona con la competencia específica:</p>
+<p style="text-align: justify;">1. Comprender los procesos físicos y psicológicos implicados en la cognición, la motivación y el aprendizaje, analizando sus implicaciones en la conducta y desarrollando estrategias de gestión emocional y del propio proceso de aprendizaje para mejorar el desempeño en el ámbito personal, social y académico y lograr mayor control sobre las acciones y sus consecuencias.</p>
+<p style="text-align: justify;"></p>]]></htmlView>
+          <jsonProperties><![CDATA[{"textTextarea":"<p style=\"text-align: justify;\">La presente Situación de Aprendizaje se relaciona con la competencia específica:</p>\n<p style=\"text-align: justify;\">1. Comprender los procesos físicos y psicológicos implicados en la cognición, la motivación y el aprendizaje, analizando sus implicaciones en la conducta y desarrollando estrategias de gestión emocional y del propio proceso de aprendizaje para mejorar el desempeño en el ámbito personal, social y académico y lograr mayor control sobre las acciones y sus consecuencias.</p>\n<p style=\"text-align: justify;\"></p>"}]]></jsonProperties>
+          <odeComponentsOrder>1</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+    <odePagStructure>
+      <odePageId>page-moos5mq4-jx5e5fve8</odePageId>
+      <odeBlockId>block-moos5mq5-3jr1n1rr2</odeBlockId>
+      <blockName>Saberes básicos</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>2</odePagStructureOrder>
+      <odePagStructureProperties>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-moos5mq4-jx5e5fve8</odePageId>
+          <odeBlockId>block-moos5mq5-3jr1n1rr2</odeBlockId>
+          <odeIdeviceId>idevice-moos5mq5-4ggxjv6je</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<p>Bloque A. El ser humano y el conocimiento de uno mismo.</p>
+<ul style="list-style-type: disc;">
+<li>Sistema nervioso central y sistema nervioso periférico.</li>
+<li>Neuronas y estructura funcional del cerebro.</li>
+</ul>
+<p></p>]]></htmlView>
+          <jsonProperties><![CDATA[{"textTextarea":"<p>Bloque A. El ser humano y el conocimiento de uno mismo.</p>\n<ul style=\"list-style-type: disc;\">\n<li>Sistema nervioso central y sistema nervioso periférico.</li>\n<li>Neuronas y estructura funcional del cerebro.</li>\n</ul>\n<p></p>"}]]></jsonProperties>
+          <odeComponentsOrder>2</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+    <odePagStructure>
+      <odePageId>page-moos5mq4-jx5e5fve8</odePageId>
+      <odeBlockId>block-moos5mq5-in0pfg8cr</odeBlockId>
+      <blockName>Criterios de evaluación</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>3</odePagStructureOrder>
+      <odePagStructureProperties>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-moos5mq4-jx5e5fve8</odePageId>
+          <odeBlockId>block-moos5mq5-in0pfg8cr</odeBlockId>
+          <odeIdeviceId>idevice-moos5mq5-byj2fraqb</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<p style="text-align: justify;">La presente Situación de Aprendizaje se relaciona con el criterios de evaluación:</p>
+<p style="text-align: justify;">1.4. Analizar la relación de la cognición, la motivación, el aprendizaje y la gestión emocional con la conducta, tanto propia como ajena, a partir de las bases teóricas fundamentales de los procesos físicos y psicológicos que intervienen en ellos.􀀃</p>]]></htmlView>
+          <jsonProperties><![CDATA[{"textTextarea":"<p style=\"text-align: justify;\">La presente Situación de Aprendizaje se relaciona con el criterios de evaluación:</p>\n<p style=\"text-align: justify;\">1.4. Analizar la relación de la cognición, la motivación, el aprendizaje y la gestión emocional con la conducta, tanto propia como ajena, a partir de las bases teóricas fundamentales de los procesos físicos y psicológicos que intervienen en ellos.􀀃</p>"}]]></jsonProperties>
+          <odeComponentsOrder>3</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-moos5mq4-lwr98esmd</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>Metodologías activas</pageName>
+  <odeNavStructureOrder>3</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Metodologías activas</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-moos5mq4-lwr98esmd</odePageId>
+      <odeBlockId>block-moos5mq5-u4ws7gnzd</odeBlockId>
+      <blockName></blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>0</odePagStructureOrder>
+      <odePagStructureProperties>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-moos5mq4-lwr98esmd</odePageId>
+          <odeBlockId>block-moos5mq5-u4ws7gnzd</odeBlockId>
+          <odeIdeviceId>idevice-moos5mq5-3vw9btqk8</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<p>Design Thinking</p>
+<p>Técnica de aprendizaje cooperativo informal: Búsqueda de información</p>
+<p>Técnicas de aprendizaje cooperativo formal: Trabajo en equipo</p>]]></htmlView>
+          <jsonProperties><![CDATA[{"textTextarea":"<p>Design Thinking</p>\n<p>Técnica de aprendizaje cooperativo informal: Búsqueda de información</p>\n<p>Técnicas de aprendizaje cooperativo formal: Trabajo en equipo</p>"}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-moos5mq4-wwd1sdyll</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>Vinculación con los proyectos y programas del centro</pageName>
+  <odeNavStructureOrder>4</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Vinculación con los proyectos y programas del centro</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-moos5mq4-wwd1sdyll</odePageId>
+      <odeBlockId>block-moos5mq5-g9n8lo12o</odeBlockId>
+      <blockName></blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>0</odePagStructureOrder>
+      <odePagStructureProperties>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-moos5mq4-wwd1sdyll</odePageId>
+          <odeBlockId>block-moos5mq5-g9n8lo12o</odeBlockId>
+          <odeIdeviceId>idevice-moos5mq5-ah0ylr7vs</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p style="text-align: justify;">La Situación de Aprendizaje se vincula al <em>Plan de Lectura, Escritura e Investigación</em> (PLEI) del centro educativo: se utilizarán recursos y materiales facilitados por el Departamento de Biología y Geología, que también colabora en el PLEI.  </p>
+<p><br /></p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-moos5mq5-ah0ylr7vs","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p style=\"text-align: justify;\">La Situación de Aprendizaje se vincula al <em>Plan de Lectura, Escritura e Investigación</em> (PLEI) del centro educativo: se utilizarán recursos y materiales facilitados por el Departamento de Biología y Geología, que también colabora en el PLEI.  </p>\n<p><br /></p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-moos5mq4-ql83ry9ps</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>Actividades complementarias y extraescolares</pageName>
+  <odeNavStructureOrder>5</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Actividades complementarias y extraescolares</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-moos5mq4-ql83ry9ps</odePageId>
+      <odeBlockId>block-moos5mq5-kn9c7mhzt</odeBlockId>
+      <blockName></blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>0</odePagStructureOrder>
+      <odePagStructureProperties>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-moos5mq4-ql83ry9ps</odePageId>
+          <odeBlockId>block-moos5mq5-kn9c7mhzt</odeBlockId>
+          <odeIdeviceId>idevice-moos5mq5-t6m6rxf1u</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<p>Como actividad complementaria se contempla visitar la exposición "Tu cuerpo humano" realizada por alumnado de Biología de 2ºESO y sita en el hall del centro.</p>]]></htmlView>
+          <jsonProperties><![CDATA[{"textTextarea":"<p>Como actividad complementaria se contempla visitar la exposición \"Tu cuerpo humano\" realizada por alumnado de Biología de 2ºESO y sita en el hall del centro.</p>"}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-moos5mq4-xe4httpl7</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>Atribución y descarga</pageName>
+  <odeNavStructureOrder>6</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Atribución y descarga</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-moos5mq4-xe4httpl7</odePageId>
+      <odeBlockId>block-moos5mq5-ea6fwc1hs</odeBlockId>
+      <blockName></blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>0</odePagStructureOrder>
+      <odePagStructureProperties>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-moos5mq4-xe4httpl7</odePageId>
+          <odeBlockId>block-moos5mq5-ea6fwc1hs</odeBlockId>
+          <odeIdeviceId>idevice-moos5mq5-0akng1cp1</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<p>Este contenido fue creado con <a href="https://exelearning.net/">eXeLearning</a>, el editor libre y de fuente abierta diseñado para crear recursos educativos.</p>]]></htmlView>
+          <jsonProperties><![CDATA[{"textTextarea":"<p>Este contenido fue creado con <a href=\"https://exelearning.net/\">eXeLearning</a>, el editor libre y de fuente abierta diseñado para crear recursos educativos.</p>"}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-moos5mq4-ar5hkaj21</odePageId>
+  <odeParentPageId>page-moos5mq4-xe4httpl7</odeParentPageId>
+  <pageName>Descarga este eXe</pageName>
+  <odeNavStructureOrder>7</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Descarga este eXe</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-moos5mq4-ar5hkaj21</odePageId>
+      <odeBlockId>block-moos5mq5-2mqect3lo</odeBlockId>
+      <blockName>Descargar archivo fuente</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>0</odePagStructureOrder>
+      <odePagStructureProperties>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-moos5mq4-ar5hkaj21</odePageId>
+          <odeBlockId>block-moos5mq5-2mqect3lo</odeBlockId>
+          <odeIdeviceId>idevice-moos5mq5-zva92tvln</odeIdeviceId>
+          <odeIdeviceTypeName>download-source-file</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-download-package-instructions"><table class="exe-table"><caption>Información general sobre este recurso educativo</caption>
+<tbody>
+<tr>
+<th>Título</th>
+<td>Actividad 2.a</td>
+</tr>
+<tr>
+<th>Descripción</th>
+<td>Actividad perteneciente al curso de Competencia Digital Docente B2</td>
+</tr>
+<tr>
+<th>Autoría</th>
+<td>Maria Jesus Fernandez</td>
+</tr>
+<tr>
+<th>Licencia</th>
+<td><a href="https://creativecommons.org/licenses/by-sa/4.0/" rel="license" class="cc cc-by-sa"><span></span>Creative Commons BY-SA 4.0</a></td>
+</tr>
+</tbody>
+</table>
+<p style="text-align: center;">Este contenido fue creado con <a href="http://exelearning.net/">eXeLearning</a>, el editor libre y de fuente abierta diseñado para crear recursos educativos.</p></div><p class="exe-download-package-link"><a href="exe-package:elp" style="color:#5656ff;">Descargar el fichero .elpx</a></p>]]></htmlView>
+          <jsonProperties></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+</odeNavStructures>
+</ode>
